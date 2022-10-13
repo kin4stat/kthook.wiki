@@ -15,5 +15,6 @@ For example:
 kCreateContextIntegral | kCreateContextEF | kFreezeThreads
 ```
 
+
 for kthook_simple and kthook_signal it can be passed as second template argument; for kthook_naked - as first argument.
 
