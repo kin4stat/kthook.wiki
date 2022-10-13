@@ -10,7 +10,7 @@ kCreateContextIntegral | kCreateContextEF | kFreezeThreads
 There are several options available:
 1. `kNone` - default behaviour
 2. `kCreateContextIntegral` - kthook will capture Integral CPU registers.
-3. `kCreateContextFP` - kthook will capture FPU CPU state(x87 and SSE registers).
+3. `kCreateContextFP` - kthook will capture FPU CPU state(x87 stack and SSE registers).
 4. `kCreateContextEF` - kthook will capture EFLAGS CPU state.
 5. `kCreateContextAll` - same as `kCreateContextIntegral | kCreateContextFP | kCreateContextEF`
 6. `kFreezeThreads` - kthook will suspend all threads before installing the hook
